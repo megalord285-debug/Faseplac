@@ -1,11 +1,11 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "fastplace",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "fastplace",
+	"description": "Client utilities",
 	"authors": [
-		"Me!"
+		"LORD"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
